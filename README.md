@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there, I'm Sarthak 👋
+- ☕ I like my work with coffee, and my code with Python.
+- 🎓 CS Student | 🤖 Aspiring AI Developer | 🌱 Open to learning
 
-<!--
-**k0sarthak/k0sarthak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 Currently Learning
+AI and Machine Learning with Python
+Natural Language Processing (NLP)
+Deep Learning architectures and applications
 
-Here are some ideas to get you started:
+- 📫 Connect with me on:
+[LinkedIn](www.linkedin.com/in/k0sarthak)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Always learning, always experimenting!
